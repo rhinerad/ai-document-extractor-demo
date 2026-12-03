@@ -1,0 +1,94 @@
+{
+  "baseline": {
+    "documents": 80,
+    "field_accuracy": 95.1,
+    "docs_all_right": 68.8,
+    "malformed_rows": 5.0,
+    "total_right_with_payments": 89.7,
+    "tricky_documents": 39,
+    "unseen_field_accuracy": 96.6,
+    "unseen_documents": 52,
+    "unparseable": 0,
+    "median_seconds": 0.37,
+    "per_field": {
+      "doc_type": 97.5,
+      "document_number": 100.0,
+      "date": 88.8,
+      "customer_name": 100.0,
+      "service_address": 100.0,
+      "po_number": 75.0,
+      "subtotal": 100.0,
+      "tax": 100.0,
+      "total": 95.0
+    }
+  },
+  "gepa": {
+    "documents": 80,
+    "field_accuracy": 98.3,
+    "docs_all_right": 86.2,
+    "malformed_rows": 0.0,
+    "total_right_with_payments": 97.4,
+    "tricky_documents": 39,
+    "unseen_field_accuracy": 99.6,
+    "unseen_documents": 52,
+    "unparseable": 0,
+    "median_seconds": 0.39,
+    "per_field": {
+      "doc_type": 98.8,
+      "document_number": 96.2,
+      "date": 92.5,
+      "customer_name": 100.0,
+      "service_address": 100.0,
+      "po_number": 98.8,
+      "subtotal": 100.0,
+      "tax": 100.0,
+      "total": 98.8
+    }
+  },
+  "lora": {
+    "documents": 80,
+    "field_accuracy": 99.9,
+    "docs_all_right": 98.8,
+    "malformed_rows": 0.0,
+    "total_right_with_payments": 100.0,
+    "tricky_documents": 39,
+    "unseen_field_accuracy": 99.8,
+    "unseen_documents": 52,
+    "unparseable": 0,
+    "median_seconds": 0.39,
+    "per_field": {
+      "doc_type": 100.0,
+      "document_number": 100.0,
+      "date": 100.0,
+      "customer_name": 100.0,
+      "service_address": 100.0,
+      "po_number": 98.8,
+      "subtotal": 100.0,
+      "tax": 100.0,
+      "total": 100.0
+    }
+  },
+  "reference": {
+    "documents": 80,
+    "field_accuracy": 100.0,
+    "docs_all_right": 100.0,
+    "malformed_rows": 0.0,
+    "total_right_with_payments": 100.0,
+    "tricky_documents": 39,
+    "unseen_field_accuracy": 100.0,
+    "unseen_documents": 52,
+    "unparseable": 0,
+    "median_seconds": 1.6,
+    "per_field": {
+      "doc_type": 100.0,
+      "document_number": 100.0,
+      "date": 100.0,
+      "customer_name": 100.0,
+      "service_address": 100.0,
+      "po_number": 100.0,
+      "subtotal": 100.0,
+      "tax": 100.0,
+      "total": 100.0
+    }
+  }
+}
